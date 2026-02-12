@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agridom AI - Client-Side Simulation</title>
+    <style>
+        :root {
+            --bg-dark: #1f1f1f;
+            --bg-card: #2d2d2d;
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0a0;
+            --accent: #6c5dd3;
+            --accent-hover: #5b4eb5;
+            --border: #3d3d3d;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .chat-container {
+            width: 100%;
+            max-width: 600px;
+            height: 80vh;
+            background-color: var(--bg-card);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .chat-header {
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+            background: rgba(45, 45, 45, 0.95);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-header h2 {
+            margin: 0;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .status-badge {
+            font-size: 0.8rem;
+            padding: 4px 8px;
+            border-radius: 12px;
+            background: rgba(76, 175, 80, 0.1);
+            color: #4caf50;
+            border: 1px solid #4caf50;
+        }
+
+        .chat-history {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .message {
+            max-width: 85%;
+            padding: 12px 16px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .message.user {
+            align-self: flex-end;
+            background-color: var(--accent);
+            color: white;
+            border-bottom-right-radius: 4px;
+        }
+
+        .message.bot {
+            align-self: flex-start;
+            background-color: #3d3d3d;
+            color: var(--text-primary);
+            border-bottom-left-radius: 4px;
+        }
+
+        .input-area {
+            padding: 20px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            gap: 10px;
+            background: var(--bg-card);
+        }
+
+        input {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #1a1a1a;
+            color: white;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: var(--accent);
+        }
+
+        button {
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: none;
+            background: var(--accent);
+            color: white;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background: var(--accent-hover);
+        }
+
+        .email-preview {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 8px;
+            font-family: monospace;
+            font-size: 0.9rem;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>🚁 Agridom AI <span class="status-badge">Simulator Mode</span></h2>
+        </div>
+        <div id="chat-history" class="chat-history">
+            <div class="message bot">
+                Hello! I am the Agridom AI Simulator. I am running entirely in your browser using local data.
+                <br><br>
+                Try asking: "Draft an email for James Paul" or "How are you doing?"
+            </div>
+        </div>
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+
+    <script>
+        // --- EMBEDDED DATA (Simulating loaded files) ---
+        const MOCK_LEADS = [
+            { name: 'James Paul Abid', company: 'Introvert Pirate Vampire', phone: '09612131515', seed: 'james-paul' },
+            { name: 'Marcus Aurelius', company: 'Stoic Solutions', phone: '555-0101', seed: 'lead-0' },
+            { name: 'Eleanor Shellstrop', company: 'Good Place Corp', phone: '555-0102', seed: 'lead-1' }
+            // ... (Adding first few for demo)
+        ];
+
+        const MOCK_DIALOGS = {
+            "hi": "hi, how are you doing?",
+            "how serve": "i am doing well. how about you?",
+            "hello": "hi there! how can i help you today?",
+            "how are you": "i'm just a computer program, but i'm functioning perfectly!",
+            "who are you": "i am the agridom sales ai assistant."
+        };
+
+        // --- CLIENT-SIDE AI ENGINE ---
+        class AtomicSynthesis {
+            constructor() {
+                this.cityIndex = 0;
+                this.categoryIndex = 0;
+
+                this.cities = ["Davao", "Bacolod", "General Santos", "Isabela", "Bukidnon"];
+
+                this.categories = [
+                    "Pilot Training", "Field Scouting", "Pro-Scouting",
+                    "Crop Mapping", "Spray Drones", "Industrial / Heavy Lift"
+                ];
+
+                this.inventory = [
+                    { model: "DJI Mini 4 Pro", category: "Field Scouting", price: "₱38,000", use_case: "Small Farm (<10ha)", benefit: "Fast Field Scouting" },
+                    { model: "Skydio X10", category: "Spray Drones", price: "₱750,000", use_case: "Large Plantation (50+ ha)", benefit: "Precision Ag Spraying" },
+                    { model: "DJI Air 3S", category: "Pro-Scouting", price: "₱55,000", use_case: "Small Farm (<10ha)", benefit: "Enhanced Scouting Visibility" },
+                    { model: "Autel Evo Lite+", category: "Pro-Scouting", price: "₱62,500", use_case: "Small Farm (<10ha)", benefit: "Pro-Level Imaging" },
+                    { model: "DJI Neo", category: "Pilot Training", price: "₱10,000", use_case: "Training / Schools", benefit: "Entry-Level Pilot Skills" },
+                    { model: "DJI Matrice 350", category: "Spray Drones", price: "₱625,000", use_case: "Large Plantation (50+ ha)", benefit: "Industrial-Grade Spraying" }
+                ];
+
+                this.assets = {
+                    openings: [
+                        "Agricultural leaders in {city} are rapidly shifting toward digital-first management.",
+                        "Recent data from the {city} region suggests a strong trend toward automated crop monitoring."
+                    ],
+                    pain_points: [
+                        "Manual scouting delays often lead to late detection of crop stress.",
+                        "Significant chemical waste is a major drain on farm profitability.",
+                        "The ongoing labor shortage makes manual field work increasingly difficult."
+                    ],
+                    roi_metrics: [
+                        "30% reduction in chemical spend through precision placement.",
+                        "Cover up to 50 hectares per day with a single operator.",
+                        "Detect nutrient deficiencies 10 days earlier than manual scouting."
+                    ],
+                    ctas: [
+                        "Would you be open to a quick 10-minute demo?",
+                        "I'd be glad to send over a full ROI breakdown specific to your hectares."
+                    ]
+                };
+            }
+
+            getSequentialCity() {
+                const city = this.cities[this.cityIndex];
+                this.cityIndex = (this.cityIndex + 1) % this.cities.length;
+                return city;
+            }
+
+            getSequentialCategory() {
+                const cat = this.categories[this.categoryIndex];
+                this.categoryIndex = (this.categoryIndex + 1) % this.categories.length;
+                return cat;
+            }
+
+            getModelForCategory(category) {
+                let matches = this.inventory.filter(m => m.category === category);
+                if (!matches.length) matches = this.inventory; // Fallback
+                return matches[Math.floor(Math.random() * matches.length)];
+            }
+
+            getFragments() {
+                // Randomly select 2 pain points and 3 ROI metrics
+                const pPoints = this.assets.pain_points.sort(() => 0.5 - Math.random()).slice(0, 2);
+                const roi = this.assets.roi_metrics.sort(() => 0.5 - Math.random()).slice(0, 3);
+                const opening = this.assets.openings[Math.floor(Math.random() * this.assets.openings.length)];
+                const cta = this.assets.ctas[Math.floor(Math.random() * this.assets.ctas.length)];
+
+                return { opening, pain_points: pPoints, roi, cta };
+            }
+        }
+
+        const generator = new AtomicSynthesis();
+
+        class AIEngine {
+            static generateResponse(query) {
+                const cleanQuery = query.toLowerCase().trim();
+                const isOutreach = ["email", "draft", "write", "send"].some(kw => cleanQuery.includes(kw));
+
+                // 1. OUTREACH GENERATION (The Framework)
+                if (isOutreach) {
+                    return this.generateOutreach(query);
+                }
+
+                // 2. DIALOG MATCHING (Simple exact/partial match)
+                for (const [key, value] of Object.entries(MOCK_DIALOGS)) {
+                    if (cleanQuery.includes(key)) return value;
+                }
+
+                // 3. FALLBACK
+                return "I am the Agridom Simulator. I can draft 6-stage sales emails or answer simple questions. Try asking me to write an email for a lead.";
+            }
+
+            static generateOutreach(query) {
+                // Find Lead
+                const lead = MOCK_LEADS.find(l => query.toLowerCase().includes(l.name.toLowerCase().split(' ')[0].toLowerCase())) || MOCK_LEADS[0];
+                const firstName = lead.name.split(' ')[0];
+                const company = lead.company;
+
+                // Synthesis
+                const city = generator.getSequentialCity();
+                const category = generator.getSequentialCategory();
+                const drone = generator.getModelForCategory(category);
+                const frags = generator.getFragments();
+
+                // 6-STAGE FRAMEWORK CONSTRUCTION
+                const subject = `${city} ${category} Implementation: Protecting ${company} Yields`;
+
+                let emailBody = `Subject: ${subject}\n\n`;
+                emailBody += `Hi ${firstName},\n\n`;
+                emailBody += `${frags.opening.replace("{city}", city)}\n\n`;
+                emailBody += `Through our discussions with similar operations, a few recurring challenges stand out:\n`;
+                frags.pain_points.forEach(p => emailBody += `- ${p}\n`);
+                emailBody += `\nTo address this for ${company}, I recommend the ${drone.model} (${drone.category}) priced at ${drone.price}.\n`;
+                emailBody += `This model is ideal for ${drone.use_case} because of its ${drone.benefit}.\n\n`;
+                emailBody += `Based on operational data, here is the measurable ROI:\n`;
+                frags.roi.forEach(r => emailBody += `• ${r}\n`);
+                emailBody += `\n${frags.cta}\n\n`;
+                emailBody += `Best regards,\nAGD - Agridom Sales AI Specialist`;
+
+                return emailBody;
+            }
+        }
+
+        // --- UI LOGIC ---
+        const input = document.getElementById('user-input');
+        const sendBtn = document.getElementById('send-btn');
+        const history = document.getElementById('chat-history');
+
+        function addMessage(role, text) {
+            const div = document.createElement('div');
+            div.className = `message ${role}`;
+
+            // Check if it's an email for special formatting
+            if (text.includes("Subject:") && role === 'bot') {
+                div.innerHTML = `<strong>Here is a draft for you:</strong><div class="email-preview">${text}</div>`;
+            } else {
+                div.textContent = text;
+            }
+
+            history.appendChild(div);
+            history.scrollTop = history.scrollHeight;
+        }
+
+        function handleSend() {
+            const text = input.value.trim();
+            if (!text) return;
+
+            addMessage('user', text);
+            input.value = '';
+
+            // Simulate thinking delay
+            setTimeout(() => {
+                const response = AIEngine.generateResponse(text);
+                addMessage('bot', response);
+            }, 600);
+        }
+
+        sendBtn.addEventListener('click', handleSend);
+        input.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') handleSend();
+        });
+
+    </script>
+
+</body>
+
+</html>

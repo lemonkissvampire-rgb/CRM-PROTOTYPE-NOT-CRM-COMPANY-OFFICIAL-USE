@@ -1,0 +1,102 @@
+name,company,phone,email,assignedTo,seed
+James Paul Abid,Introvert Pirate Vampire,9612131515,introvertpiratevampire@gmail.com,,james-paul
+Marcus Aurelius,Stoic Solutions,555-0101,marcus@stoic.com,Mark,lead-0
+Eleanor Shellstrop,Good Place Corp,555-0102,ellie@forney.com,Sarah,lead-1
+Michael Scott,Dunder Mifflin,555-0103,m.scott@dm.com,Dwight,lead-2
+Shiv Roy,Waystar Royco,555-0104,s.roy@waystar.com,Roman,lead-3
+Leslie Knope,Pawnee Gov,555-0105,l.knope@pawnee.gov,Ben,lead-4
+Tony Stark,Stark Ind.,555-0106,ts@stark.com,Happy,lead-5
+Kim Wexler,HHM Law,555-0107,kim@hhm.law,Jimmy,lead-6
+Ted Lasso,AFC Richmond,555-0108,ted@afc.com,Beard,lead-7
+Beth Harmon,Gambit LLC,555-0109,beth@chess.com,Benny,lead-8
+Marty Byrde,Blue Cat Lodge,555-0110,marty@ozark.com,Wendy,lead-9
+Bruce Wayne,Wayne Ent.,555-0111,b.wayne@wayne.com,Alfred,lead-10
+Peggy Olson,Sterling Cooper,555-0112,polson@sc.com,Don,lead-11
+Walter White,Heisenberg Co,555-0113,w.white@chem.com,Jesse,lead-12
+Daenerys Targ,Dragon Air,555-0114,dany@fire.com,Jorah,lead-13
+Peter Parker,Daily Bugle,555-0115,peter@pics.com,MJ,lead-14
+Katniss Everdeen,District 12,555-0116,kat@archery.com,Haymitch,lead-15
+Logan Roy,Waystar Royco,555-0117,l.roy@waystar.com,Gerri,lead-16
+Robin Hood,Sherwood Inc,555-0118,robin@forest.com,Marian,lead-17
+Sherlock Holmes,Baker St Consulting,555-0119,sh@detect.com,Watson,lead-18
+Hermione Granger,S.P.E.W,555-0120,hg@magic.com,Ron,lead-19
+Steve Rogers,Shield Corp,555-0121,steve@shield.org,Bucky,lead-20
+Natasha Romanoff,Red Room Tech,555-0122,nat@spy.com,Clint,lead-21
+Jim Halpert,Athlead,555-0123,jim@athlead.com,Pam,lead-22
+Dwight Schrute,Schrute Farms,555-0125,dwight@beet.com,Angela,lead-23
+Harvey Specter,Pearson Hardman,555-0126,harvey@law.com,Donna,lead-24
+Mike Ross,Pearson Hardman,555-0127,mike@law.com,Rachel,lead-25
+Jon Snow,Night's Watch,555-0131,jon@wall.com,Sam,lead-26
+Arya Stark,Faceless Ltd,555-0132,noone@braavos.com,Gendry,lead-27
+Sansa Stark,Winterfell Corp,555-0133,sansa@north.com,Brienne,lead-28
+Tyrion Lannister,Casterly Wine,555-0134,tyrion@imp.com,Varys,lead-29
+Jaime Lannister,Kingsguard Inc,555-0135,jaime@lion.com,Cersei,lead-30
+Saul Goodman,Better Call Inc,555-0137,saul@justice.com,Huell,lead-31
+Gus Fring,Los Pollos,555-0138,gus@chicken.com,Mike,lead-32
+Jesse Pinkman,Vamonos Pest,555-0139,jesse@science.com,Badger,lead-33
+Skyler White,White Wash,555-0140,sky@carwash.com,Marie,lead-34
+Frank Underwood,House Cards,555-0141,frank@dc.gov,Claire,lead-35
+Doug Stamper,Cashew Tech,555-0142,doug@stamper.com,Frank,lead-36
+Olivia Pope,Pope & Assoc,555-0143,liv@gladiator.com,Huck,lead-37
+Annalise Keating,Middleton Law,555-0144,ak@law.edu,Bonnie,lead-38
+Rick Grimes,Alexandria Co,555-0145,rick@safety.com,Daryl,lead-39
+Michonne Hawthorne,Katana Group,555-0146,m@sword.com,Rick,lead-40
+Glenn Rhee,Delivery Ops,555-0147,glenn@supply.com,Maggie,lead-41
+Tommy Shelby,Blinders Ltd,555-0148,tommy@bham.uk,Arthur,lead-42
+Polly Gray,Shelby Trust,555-0149,polly@finance.com,Ada,lead-43
+John Wick,Continental,555-0150,john@pencils.com,Winston,lead-44
+James Bond,MI6 Services,555-0151,007@mi6.gov,M,lead-45
+Lara Croft,Tomb Raiders,555-0152,lara@mansion.com,Jonah,lead-46
+Nathan Drake,Fortune Hunt,555-0153,nate@uncharted.com,Sully,lead-47
+Joel Miller,Firefly Sol,555-0154,joel@qzone.com,Ellie,lead-48
+Arthur Morgan,Van Der Linde,555-0155,arthur@outlaw.com,Dutch,lead-49
+Geralt Rivia,Witcher Hire,555-0156,white.wolf@kaer.com,Yennefer,lead-50
+Ciri Fiona,Elder Blood,555-0157,ciri@zireael.com,Geralt,lead-51
+Master Chief,UNSC Navy,555-0158,chief@halo.com,Cortana,lead-52
+Samus Aran,Bounty Tech,555-0159,samus@vocal.com,Adam,lead-53
+Kratos War,Spartan Log,555-0160,dad@midgard.com,Atreus,lead-54
+Aloy Sobeck,Horizon Optic,555-0161,aloy@focus.com,Sylens,lead-55
+Ezio Auditore,Brotherhood,555-0162,ezio@florence.it,Leonardo,lead-56
+Altair Ibn,Creed Assoc,555-0163,altair@masyaf.com,Al Mualim,lead-57
+Solid Snake,Foxhound,555-0164,snake@codec.com,Otacon,lead-58
+Gordon Freeman,Black Mesa,555-0165,gordon@lambda.com,Alyx,lead-59
+Jack Sparrow,Pearl Marine,555-0166,jack@rum.com,Gibbs,lead-60
+Elizabeth Swann,Port Royal,555-0167,liz@governor.com,Will,lead-61
+Indiana Jones,Marshall Uni,555-0168,indy@museum.edu,Shorty,lead-62
+Han Solo,Falcon Air,555-0169,han@kessel.com,Chewie,lead-63
+Leia Organa,Alliance NGO,555-0170,princess@rebel.org,Luke,lead-64
+Frodo Baggins,Shire Goods,555-0171,frodo@ring.com,Samwise,lead-65
+Gandalf Grey,Maia Consult,555-0172,wizard@white.com,Pippin,lead-66
+Aragorn Elessar,Gondor Mgmt,555-0173,king@gondor.gov,Legolas,lead-67
+Harry Potter,Auror Dept,555-0174,harry@hogwarts.uk,Ron,lead-68
+Albus Dumbledore,Phoenix Grp,555-0175,head@school.uk,Minerva,lead-69
+Severus Snape,Potions Inc,555-0176,sev@dungeon.com,Lily,lead-70
+Katara Tribe,Water Tribe,555-0177,katara@south.com,Aang,lead-71
+Zuko Prince,Fire Nation,555-0178,zuko@honor.com,Iroh,lead-72
+Korra Avatar,Republic City,555-0179,avatar@balance.com,Asami,lead-73
+Edward Elric,Alchemy Lab,555-0180,ed@fullmetal.com,Al,lead-74
+Roy Mustang,Flame Mil,555-0181,roy@central.gov,Riza,lead-75
+Spike Spiegel,Bebop Bounty,555-0182,spike@bebop.com,Jet,lead-76
+Faye Valentine,Casino Royal,555-0183,faye@debt.com,Ed,lead-77
+Eren Jaeger,Titan Walls,555-0184,eren@freedom.com,Mikasa,lead-78
+Levi Ackerman,Survey Corps,555-0185,levi@clean.com,Erwin,lead-79
+Saitama Hero,Z-City Ops,555-0186,punch@hero.com,Genos,lead-80
+Monkey D. Luffy,Straw Hat,555-0187,king@pirate.com,Zoro,lead-81
+Nami Map,Navigator,555-0188,nami@money.com,Sanji,lead-82
+Tanjiro Kamado,Slayer Corp,555-0189,tan@sun.com,Nezuko,lead-83
+Giyuu Tomioka,Water Hash,555-0190,giyuu@quiet.com,Shinobu,lead-84
+Deku Midoriya,UA High,555-0191,deku@allmight.com,Bakugo,lead-85
+All Might,Peace Symbol,555-0192,hero@top.com,Gran,lead-86
+Naruto Uzumaki,Hidden Leaf,555-0193,naruto@hokage.com,Sasuke,lead-87
+Kakashi Hatake,Ninja Logic,555-0194,copy@ninja.com,Guy,lead-88
+Ichigo Kurosaki,Soul Society,555-0195,ichigo@hollow.com,Rukia,lead-89
+Yusuke Urameshi,Spirit Detect,555-0196,yusuke@spirit.com,Kuwabara,lead-90
+Gon Freecss,Hunter Org,555-0197,gon@island.com,Killua,lead-91
+Kurapika Kurta,Chains Inc,555-0198,kura@eyes.com,Leorio,lead-92
+Spike Buffy,Slayer Help,555-0199,spike@vamp.com,Angel,lead-93
+Willow Rosen,Magic Tech,555-0200,willow@witch.com,Tara,lead-94
+Fox Mulder,X-Files,555-0201,fox@believe.com,Scully,lead-95
+Dana Scully,FBI Medical,555-0202,dana@science.com,Mulder,lead-96
+Jack Bauer,CTU Ops,555-0203,jack@24.com,Chloe,lead-97
+Gregory House,Plainsboro,555-0204,house@vicodin.com,Wilson,lead-98
+Perry Mason,Defense Law,555-0205,perry@court.com,Della,lead-99

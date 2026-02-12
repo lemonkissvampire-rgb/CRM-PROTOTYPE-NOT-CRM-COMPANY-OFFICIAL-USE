@@ -1,0 +1,151 @@
+Sale ID,Date,Drone Model,Ag-Category,Units,Unit Price,City (Philippines)
+DR-1001,2026-01-01,DJI Mini 4 Pro,Field Scouting,3,"38,000 PHP",Davao City
+DR-1002,2026-01-02,Skydio X10,SPRAYER,1,"750,000 PHP",Bacolod City
+DR-1003,2026-01-02,DJI Air 3S,Pro-Scouting,5,"55,000 PHP",General Santos
+DR-1004,2026-01-03,Autel Evo Lite+,Pro-Scouting,2,"62,500 PHP",Davao City
+DR-1005,2026-01-04,DJI Neo,Pilot Training,12,"10,000 PHP",Bacolod City
+DR-1006,2026-01-05,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Isabela
+DR-1007,2026-01-05,Potensic Atom,Pilot Training,8,"15,000 PHP",General Santos
+DR-1008,2026-01-06,Parrot Anafi USA,Inspection,2,"350,000 PHP",Davao City
+DR-1009,2026-01-07,DJI Mavic 3 Pro,Crop Mapping,4,"110,000 PHP",Bacolod City
+DR-1010,2026-01-08,Freefly Alta X,Heavy Lift/Ag,1,"910,000 PHP",Davao City
+DR-1011,2026-01-09,DJI Mini 4 Pro,Field Scouting,2,"38,000 PHP",General Santos
+DR-1012,2026-01-10,DJI Neo,Pilot Training,10,"10,000 PHP",Isabela
+DR-1013,2026-01-11,DJI Air 3S,Pro-Scouting,3,"55,000 PHP",Bukidnon
+DR-1014,2026-01-12,Autel Evo Lite+,Pro-Scouting,4,"62,500 PHP",Bacolod City
+DR-1015,2026-01-13,Skydio X10,Spray Drones,1,"750,000 PHP",General Santos
+DR-1016,2026-01-14,DJI Mini 4 Pro,Field Scouting,5,"38,000 PHP",Davao City
+DR-1017,2026-01-15,DJI Air 3S,Pro-Scouting,2,"55,000 PHP",Bacolod City
+DR-1018,2026-01-16,Potensic Atom,Pilot Training,15,"15,000 PHP",General Santos
+DR-1019,2026-01-17,DJI Neo,Pilot Training,20,"10,000 PHP",Davao City
+DR-1020,2026-01-18,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Bacolod City
+DR-1021,2026-01-19,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Bukidnon
+DR-1022,2026-01-20,DJI Mavic 3 Pro,Crop Mapping,2,"110,000 PHP",Isabela
+DR-1023,2026-01-21,Skydio X10,Precision Ag,1,"750,000 PHP",Davao City
+DR-1024,2026-01-22,DJI Neo,Pilot Training,8,"10,000 PHP",Bacolod City
+DR-1025,2026-01-23,Autel Evo Lite+,Pro-Scouting,3,"62,500 PHP",General Santos
+DR-1026,2026-01-24,DJI Mini 4 Pro,Field Scouting,7,"38,000 PHP",Davao City
+DR-1027,2026-01-25,DJI Air 3S,Pro-Scouting,4,"55,000 PHP",Bacolod City
+DR-1028,2026-01-26,Potensic Atom,Pilot Training,6,"15,000 PHP",Isabela
+DR-1029,2026-01-27,DJI Neo,Pilot Training,25,"10,000 PHP",Bukidnon
+DR-1030,2026-01-28,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",General Santos
+DR-1031,2026-01-29,DJI Mini 4 Pro,Field Scouting,3,"38,000 PHP",Davao City
+DR-1032,2026-01-30,DJI Air 3S,Pro-Scouting,5,"55,000 PHP",Bacolod City
+DR-1033,2026-01-31,Skydio X10,Spray Drones,1,"750,000 PHP",General Santos
+DR-1034,2026-02-01,DJI Neo,Pilot Training,14,"10,000 PHP",Davao City
+DR-1035,2026-02-02,Autel Evo Lite+,Pro-Scouting,2,"62,500 PHP",Bacolod City
+DR-1036,2026-02-03,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Isabela
+DR-1037,2026-02-04,DJI Air 3S,Pro-Scouting,3,"55,000 PHP",Bukidnon
+DR-1038,2026-02-05,Potensic Atom,Pilot Training,9,"15,000 PHP",Davao City
+DR-1039,2026-02-06,DJI Neo,Pilot Training,11,"10,000 PHP",Bacolod City
+DR-1040,2026-02-07,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",General Santos
+DR-1041,2026-02-08,DJI Mini 4 Pro,Field Scouting,2,"38,000 PHP",Davao City
+DR-1042,2026-02-09,DJI Air 3S,Pro-Scouting,6,"55,000 PHP",Bacolod City
+DR-1043,2026-02-10,Skydio X10,Spray Drones,1,"750,000 PHP",Isabela
+DR-1044,2026-02-11,DJI Neo,Pilot Training,18,"10,000 PHP",Bukidnon
+DR-1045,2026-02-12,Autel Evo Lite+,Pro-Scouting,5,"62,500 PHP",General Santos
+DR-1046,2026-02-13,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Davao City
+DR-1047,2026-02-14,DJI Air 3S,Pro-Scouting,2,"55,000 PHP",Bacolod City
+DR-1048,2026-02-15,Potensic Atom,Pilot Training,7,"15,000 PHP",Isabela
+DR-1049,2026-02-16,DJI Neo,Pilot Training,22,"10,000 PHP",Davao City
+DR-1050,2026-02-17,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Bacolod City
+DR-1051,2026-02-18,DJI Mini 4 Pro,Field Scouting,3,"38,000 PHP",General Santos
+DR-1052,2026-02-19,DJI Air 3S,Pro-Scouting,4,"55,000 PHP",Bukidnon
+DR-1053,2026-02-20,Skydio X10,Spray Drones,1,"750,000 PHP",Davao City
+DR-1054,2026-02-21,DJI Neo,Pilot Training,10,"10,000 PHP",Bacolod City
+DR-1055,2026-02-22,Autel Evo Lite+,Pro-Scouting,3,"62,500 PHP",Isabela
+DR-1056,2026-02-23,DJI Mini 4 Pro,Field Scouting,6,"38,000 PHP",Davao City
+DR-1057,2026-02-24,DJI Air 3S,Pro-Scouting,5,"55,000 PHP",General Santos
+DR-1058,2026-02-25,Potensic Atom,Pilot Training,12,"15,000 PHP",Bacolod City
+DR-1059,2026-02-26,DJI Neo,Pilot Training,30,"10,000 PHP",Davao City
+DR-1060,2026-02-27,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Isabela
+DR-1061,2026-02-28,DJI Mini 4 Pro,Field Scouting,2,"38,000 PHP",Bukidnon
+DR-1062,2026-03-01,DJI Air 3S,Pro-Scouting,3,"55,000 PHP",Davao City
+DR-1063,2026-03-02,Skydio X10,Spray Drones,1,"750,000 PHP",Bacolod City
+DR-1064,2026-03-03,DJI Neo,Pilot Training,15,"10,000 PHP",General Santos
+DR-1065,2026-03-04,Autel Evo Lite+,Pro-Scouting,4,"62,500 PHP",Davao City
+DR-1066,2026-03-05,DJI Mini 4 Pro,Field Scouting,5,"38,000 PHP",Bacolod City
+DR-1067,2026-03-06,DJI Air 3S,Pro-Scouting,2,"55,000 PHP",Isabela
+DR-1068,2026-03-07,Potensic Atom,Pilot Training,8,"15,000 PHP",Bukidnon
+DR-1069,2026-03-08,DJI Neo,Pilot Training,12,"10,000 PHP",Davao City
+DR-1070,2026-03-09,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Bacolod City
+DR-1071,2026-03-10,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",General Santos
+DR-1072,2026-03-11,DJI Air 3S,Pro-Scouting,6,"55,000 PHP",Davao City
+DR-1073,2026-03-12,Skydio X10,Spray Drones,1,"750,000 PHP",Isabela
+DR-1074,2026-03-13,DJI Neo,Pilot Training,20,"10,000 PHP",Bacolod City
+DR-1075,2026-03-14,Autel Evo Lite+,Pro-Scouting,3,"62,500 PHP",Bukidnon
+DR-1076,2026-03-15,DJI Mini 4 Pro,Field Scouting,7,"38,000 PHP",Davao City
+DR-1077,2026-03-16,DJI Air 3S,Pro-Scouting,4,"55,000 PHP",Bacolod City
+DR-1078,2026-03-17,Potensic Atom,Pilot Training,10,"15,000 PHP",General Santos
+DR-1079,2026-03-18,DJI Neo,Pilot Training,25,"10,000 PHP",Isabela
+DR-1080,2026-03-19,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Davao City
+DR-1081,2026-03-20,DJI Mini 4 Pro,Field Scouting,3,"38,000 PHP",Bacolod City
+DR-1082,2026-03-21,DJI Air 3S,Pro-Scouting,5,"55,000 PHP",Bukidnon
+DR-1083,2026-03-22,Skydio X10,Spray Drones,1,"750,000 PHP",General Santos
+DR-1084,2026-03-23,DJI Neo,Pilot Training,14,"10,000 PHP",Davao City
+DR-1085,2026-03-24,Autel Evo Lite+,Pro-Scouting,2,"62,500 PHP",Bacolod City
+DR-1086,2026-03-25,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Isabela
+DR-1087,2026-03-26,DJI Air 3S,Pro-Scouting,3,"55,000 PHP",General Santos
+DR-1088,2026-03-27,Potensic Atom,Pilot Training,9,"15,000 PHP",Davao City
+DR-1089,2026-03-28,DJI Neo,Pilot Training,11,"10,000 PHP",Bacolod City
+DR-1090,2026-03-29,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Bukidnon
+DR-1091,2026-03-30,DJI Mini 4 Pro,Field Scouting,2,"38,000 PHP",Isabela
+DR-1092,2026-03-31,DJI Air 3S,Pro-Scouting,6,"55,000 PHP",Davao City
+DR-1093,2026-04-01,Skydio X10,Spray Drones,1,"750,000 PHP",Bacolod City
+DR-1094,2026-04-02,DJI Neo,Pilot Training,18,"10,000 PHP",General Santos
+DR-1095,2026-04-03,Autel Evo Lite+,Pro-Scouting,5,"62,500 PHP",Davao City
+DR-1096,2026-04-04,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Bacolod City
+DR-1097,2026-04-05,DJI Air 3S,Pro-Scouting,2,"55,000 PHP",Isabela
+DR-1098,2026-04-06,Potensic Atom,Pilot Training,7,"15,000 PHP",Bukidnon
+DR-1099,2026-04-07,DJI Neo,Pilot Training,22,"10,000 PHP",General Santos
+DR-1100,2026-04-08,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",Davao City
+DR-1101,2026-04-09,DJI Mini 4 Pro,Field Scouting,3,"38,000 PHP",Bacolod City
+DR-1102,2026-04-10,DJI Air 3S,Pro-Scouting,4,"55,000 PHP",Isabela
+DR-1103,2026-04-11,Skydio X10,Spray Drones,1,"750,000 PHP",Davao City
+DR-1104,2026-04-12,DJI Neo,Pilot Training,10,"10,000 PHP",Bukidnon
+DR-1105,2026-04-13,Autel Evo Lite+,Pro-Scouting,3,"62,500 PHP",General Santos
+DR-1106,2026-04-14,DJI Mini 4 Pro,Field Scouting,6,"38,000 PHP",Bacolod City
+DR-1107,2026-04-15,DJI Air 3S,Pro-Scouting,5,"55,000 PHP",Davao City
+DR-1108,2026-04-16,Potensic Atom,Pilot Training,12,"15,000 PHP",Isabela
+DR-1109,2026-04-17,DJI Neo,Pilot Training,30,"10,000 PHP",Bacolod City
+DR-1110,2026-04-18,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",General Santos
+DR-1111,2026-04-19,DJI Mini 4 Pro,Field Scouting,2,"38,000 PHP",Davao City
+DR-1112,2026-04-20,DJI Air 3S,Pro-Scouting,3,"55,000 PHP",Bukidnon
+DR-1113,2026-04-21,Skydio X10,Spray Drones,1,"750,000 PHP",Isabela
+DR-1114,2026-04-22,DJI Neo,Pilot Training,15,"10,000 PHP",Bacolod City
+DR-1115,2026-04-23,Autel Evo Lite+,Pro-Scouting,4,"62,500 PHP",General Santos
+DR-1116,2026-04-24,DJI Mini 4 Pro,Field Scouting,5,"38,000 PHP",Davao City
+DR-1117,2026-04-25,DJI Air 3S,Pro-Scouting,2,"55,000 PHP",Bacolod City
+DR-1118,2026-04-26,Potensic Atom,Pilot Training,8,"15,000 PHP",Isabela
+DR-1119,2026-04-27,DJI Neo,Pilot Training,12,"10,000 PHP",Bukidnon
+DR-1120,2026-04-28,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",General Santos
+DR-1121,2026-04-29,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Davao City
+DR-1122,2026-04-30,DJI Air 3S,Pro-Scouting,6,"55,000 PHP",Bacolod City
+DR-1123,2026-05-01,Skydio X10,Spray Drones,1,"750,000 PHP",Isabela
+DR-1124,2026-05-02,DJI Neo,Pilot Training,20,"10,000 PHP",Bukidnon
+DR-1125,2026-05-03,Autel Evo Lite+,Pro-Scouting,3,"62,500 PHP",General Santos
+DR-1126,2026-05-04,DJI Mini 4 Pro,Field Scouting,7,"38,000 PHP",Davao City
+DR-1127,2026-05-05,DJI Air 3S,Pro-Scouting,4,"55,000 PHP",Bacolod City
+DR-1128,2026-05-06,Potensic Atom,Pilot Training,10,"15,000 PHP",Isabela
+DR-1129,2026-05-07,DJI Neo,Pilot Training,25,"10,000 PHP",Bukidnon
+DR-1130,2026-05-08,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",General Santos
+DR-1131,2026-05-09,DJI Mini 4 Pro,Field Scouting,3,"38,000 PHP",Davao City
+DR-1132,2026-05-10,DJI Air 3S,Pro-Scouting,5,"55,000 PHP",Bacolod City
+DR-1133,2026-05-11,Skydio X10,Spray Drones,1,"750,000 PHP",Isabela
+DR-1134,2026-05-12,DJI Neo,Pilot Training,14,"10,000 PHP",Bukidnon
+DR-1135,2026-05-13,Autel Evo Lite+,Pro-Scouting,2,"62,500 PHP",General Santos
+DR-1136,2026-05-14,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Davao City
+DR-1137,2026-05-15,DJI Air 3S,Pro-Scouting,3,"55,000 PHP",Bacolod City
+DR-1138,2026-05-16,Potensic Atom,Pilot Training,9,"15,000 PHP",Isabela
+DR-1139,2026-05-17,DJI Neo,Pilot Training,11,"10,000 PHP",Bukidnon
+DR-1140,2026-05-18,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",General Santos
+DR-1141,2026-05-19,DJI Mini 4 Pro,Field Scouting,2,"38,000 PHP",Davao City
+DR-1142,2026-05-20,DJI Air 3S,Pro-Scouting,6,"55,000 PHP",Bacolod City
+DR-1143,2026-05-21,Skydio X10,Spray Drones,1,"750,000 PHP",Isabela
+DR-1144,2026-05-22,DJI Neo,Pilot Training,18,"10,000 PHP",Bukidnon
+DR-1145,2026-05-23,Autel Evo Lite+,Pro-Scouting,5,"62,500 PHP",General Santos
+DR-1146,2026-05-24,DJI Mini 4 Pro,Field Scouting,4,"38,000 PHP",Davao City
+DR-1147,2026-05-25,DJI Air 3S,Pro-Scouting,2,"55,000 PHP",Bacolod City
+DR-1148,2026-05-26,Potensic Atom,Pilot Training,7,"15,000 PHP",Isabela
+DR-1149,2026-05-27,DJI Neo,Pilot Training,22,"10,000 PHP",Bukidnon
+DR-1150,2026-05-28,DJI Matrice 350,Industrial/Ag,1,"625,000 PHP",General Santos

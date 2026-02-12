@@ -1,0 +1,365 @@
+Question: Is Agridom a real company?
+Answer: We certainly are! We are the leading provider of XAG agricultural technology in the Philippines.
+
+Question: What do you guys actually do?
+Answer: We help farmers modernize. From drones that spray crops to mapping solutions, we’re all about making farming efficient.
+
+Question: Where are you located?
+Answer: Our main headquarters is in Davao City, and we have a major service hub in Bongabon, Nueva Ecija.
+
+Question: Do you serve Luzon?
+Answer: Absolutely. Our Nueva Ecija office is dedicated to serving our North and Central Luzon farmers.
+
+Question: Do you serve Mindanao?
+Answer: Yes, Mindanao is our home base! We operate extensively across the region.
+
+Question: Do you serve Visayas?
+Answer: While our main offices are in Luzon and Mindanao, we are actively looking for partners in Visayas to better serve you.
+
+Question: How long have you been in business?
+Answer: Agridom has been a trusted name in agri-solutions, leading the charge in drone technology for years.
+
+Question: Why should I trust Agridom?
+Answer: We are authorized partners of XAG and have a proven track record across the Philippines.
+
+Question: Who is the owner of Agridom?
+Answer: We are a corporate entity (Agridom Solutions Corp) run by a team of dedicated agricultural and tech professionals.
+
+Question: Are you a scam?
+Answer: Not at all! We are a registered corporation with physical offices and hundreds of happy clients.
+
+Question: Who am I speaking with?
+Answer: I’m your Agridom AI Assistant! I’m here to make sure you get the right tech without the wait.
+
+Question: Are you a robot?
+Answer: I am an AI, but I’ve been trained by our best agricultural experts to give you the same level of care as a human agent.
+
+Question: What are your office hours?
+Answer: Our human team is available 8 AM - 5 PM, but I’m here 24/7 to answer your questions.
+
+Question: How fast do you reply?
+Answer: Me? Instantly! Our human team usually gets back to you within 24 hours.
+
+Question: How do I talk to a human?
+Answer: Just type "Talk to Human" and I will alert our team to jump in.
+
+Question: Do you have a contact number?
+Answer: You can reach us directly at +63 998 963 2225.
+
+Question: What is your email address?
+Answer: Drop us a line at info@agridomcorp.com.
+
+Question: Can I visit your office?
+Answer: We’d love that! You can visit us in Davao or Nueva Ecija to see the drones in action.
+
+Question: Can you speak Tagalog?
+Answer: I can understand Tagalog and will do my best to assist you in the language you're most comfortable with!
+
+Question: Are you closed on holidays?
+Answer: Our offices might be, but I never sleep! Feel free to ask me anything anytime.
+
+Question: What is the flagship model for spraying?
+Answer: That would be the XAG P100 Pro. It’s a beast in the field with a 50kg payload capacity.
+
+Question: How much liquid can the P100 Pro carry?
+Answer: It features a 50-liter smart liquid tank, perfect for large-scale operations.
+
+Question: What about granular spreading?
+Answer: The P100 Pro has an 80-liter granule container for fertilizers and seeds.
+
+Question: What is the XAG P150?
+Answer: The P150 is the next evolution, pushing payloads up to 70kg for even higher efficiency.
+
+Question: What is the spray width of the XAG P100 Pro?
+Answer: You’re looking at an effective spray width of 5 to 10 meters, depending on your flight altitude.
+
+Question: How many hectares can it cover in an hour?
+Answer: For rice weeding, it can hit up to 28 hectares per hour at top speed.
+
+Question: Can it spray orchards?
+Answer: Yes, we have a specific "Orchard Mode" for spraying fruit trees like Mango.
+
+Question: Does it help with rice seeding?
+Answer: Definitely. It provides much more even distribution than hand-casting seeds.
+
+Question: Can it handle powder chemicals?
+Answer: The RevoCast system is primarily for granules, but certain powder-coated granules work fine.
+
+Question: Can the P100 Pro carry 50kg of liquid AND 50kg of granules?
+Answer: Not at the same time! You swap the modules depending on the task.
+
+Question: What is the maximum spray capacity?
+Answer: This depends on the specific XAG model. Some are designed for high-volume efficiency.
+
+Question: What's the maximum flow rate of the P150?
+Answer: It can push up to 30 liters per minute!
+
+Question: Is the P100 Pro the "Pro" version of the P100?
+Answer: Exactly! It has upgraded motors, larger propellers, and a higher payload capacity.
+
+Question: Can the drone fly itself?
+Answer: Yes, XAG drones are highly automated. You set the path, and it does the work.
+
+Question: How many drones can one person fly?
+Answer: The system supports "Swarm Mode," where one operator can manage multiple drones at once.
+
+Question: What is the DJI Mini 4 Pro used for in farming?
+Answer: While not for spraying, it’s our go-to for quick field scouting ($759). It fits in your pocket but shoots 4K video.
+
+Question: Is the Skydio X10 good for mapping?
+Answer: It’s world-class. At $15,000, it uses AI to fly through complex environments like forests or structures without crashing.
+
+Question: What makes the DJI Matrice 350 special?
+Answer: It’s an enterprise "Swiss Army Knife" ($12,500). You can swap out cameras for thermal sensors or high-zoom lenses.
+
+Question: Do you sell the DJI Air 3S?
+Answer: Yes, that’s a great prosumer choice ($1,099) for high-quality farm photography.
+
+Question: Is the Autel Evo Lite+ better?
+Answer: It’s a strong competitor ($1,249). It depends on your specific needs for image quality.
+
+Question: What’s the cheapest drone you have?
+Answer: For basic aerial views, the DJI Neo is very affordable at $199.
+
+Question: Do you have the Potensic Atom?
+Answer: Yes, it’s a great budget-friendly option ($299) for basic aerial tasks.
+
+Question: Do you sell thermal drones?
+Answer: Yes, some enterprise models like the Matrice 350 can be equipped with thermal cameras.
+
+Question: What is the sensor size on the DJI Air 3S?
+Answer: It features a 1-inch CMOS main camera, which is professional-grade for $1,099.
+
+Question: Is the Skydio X10 waterproof?
+Answer: It has an IP55 rating, so it can handle rain and dust.
+
+Question: How accurate is the flight path?
+Answer: With RTK (Real-Time Kinematic) technology, the drone has centimeter-level positioning accuracy.
+
+Question: What is "Rotary Atomization"?
+Answer: It’s XAG’s signature tech. Instead of traditional nozzles, it uses spinning discs to create uniform droplets (60-400 microns) that stick to leaves better.
+
+Question: Does it have obstacle avoidance?
+Answer: Yes! It uses 4D Imaging Radar that detects obstacles up to 80 meters away.
+
+Question: Can it fly in hilly areas?
+Answer: Absolutely. It has Terrain-Following Radar that maintains a consistent height above the crop canopy even on 45° slopes.
+
+Question: What is the IP rating of the XAG drones?
+Answer: They are rated IPX6K, meaning they are dustproof and can be washed down with a hose after a day in the field.
+
+Question: How long does the battery last?
+Answer: A standard flight is about 10-15 minutes when fully loaded, but we focus on "Fast Charging" to keep you in the air.
+
+Question: How long does it take to charge?
+Answer: With the GC4000+ SuperCharge Station, you can go from 30% to 95% in just 11 minutes.
+
+Question: Does the charger use gasoline?
+Answer: The GC4000+ is a gas-powered mobile generator—perfect for farms without a power outlet nearby.
+
+Question: How many batteries do I need?
+Answer: We recommend a "two-battery, one-charger" cycle for non-stop operation.
+
+Question: What is "RealTerra"?
+Answer: It’s XAG’s mapping module. It can map 6.67 hectares in just 10 minutes.
+
+Question: Can it identify weeds?
+Answer: Yes, the AI can analyze mapping data to create "Prescription Maps" that tell the drone to spray only where weeds are.
+
+Question: Can it fly in the wind?
+Answer: It can withstand winds up to 12 meters per second.
+
+Question: Does it work without an internet connection?
+Answer: Yes, the XAG Local Network Terminal allows the drone to operate even in remote "dead zones."
+
+Question: Does the drone have a "Return to Home" feature?
+Answer: Of course. If the battery is low or signal is lost, it automatically returns to the takeoff point.
+
+Question: Can I control the drone with my smartphone?
+Answer: Yes, the "XAG One" app is designed for exactly that.
+
+Question: Why drones? Why not traditional spraying?
+Answer: Drones are faster, safer for the farmer, and much more precise, which saves you money on chemicals.
+
+Question: Is this just for rice?
+Answer: Not at all! We work with banana, mango, corn, and many other high-value crops.
+
+Question: Do you support Lakatan farmers?
+Answer: Yes, we have specialized experience with both Lakatan and Cavendish banana plantations.
+
+Question: Can you help with mango trees?
+Answer: Yes! Drones are excellent for reaching the canopy of mango trees.
+
+Question: Can I use it for banana plantations?
+Answer: It’s perfect for it. The downward wind from the propellers helps the spray reach the underside of the leaves.
+
+Question: Can I use it for corn?
+Answer: Yes, it’s excellent for corn, especially for mid-to-late season spraying when tractors can't enter the field.
+
+Question: Can it be used for aquaculture?
+Answer: Yes! It’s perfect for feeding fish or shrimp in large ponds.
+
+Question: Can I use it for cattle herding?
+Answer: Some farmers use drones for monitoring livestock, though it's not their primary design.
+
+Question: Can it detect birds?
+Answer: Yes, the radar can detect moving objects, including birds.
+
+Question: Is this safe for the environment?
+Answer: Actually, it's better. Precision spraying means less chemical runoff and waste.
+
+Question: Where can I see your price list?
+Answer: Prices vary based on the package. I can give you some estimates, or a human agent can send a formal quote.
+
+Question: Do you offer discounts?
+Answer: We occasionally have promotions. It’s best to speak with a sales agent for the latest deals.
+
+Question: Can I pay via bank transfer?
+Answer: Yes, we accept various payment methods. Our sales team can provide the details.
+
+Question: Can I pay in installments?
+Answer: This is something you can discuss with our sales representatives.
+
+Question: Do you provide a VAT invoice?
+Answer: Yes, we provide official receipts and invoices for all purchases.
+
+Question: Can I change my order after it's placed?
+Answer: Please contact your assigned sales agent immediately to see if changes are still possible.
+
+Question: Can I buy just one drone?
+Answer: Of course! Whether you need one drone or a whole fleet, we’ve got you covered.
+
+Question: Can I buy drones in bulk?
+Answer: Yes, we handle fleet orders for large plantations and cooperatives.
+
+Question: Do you have used drones for sale?
+Answer: We primarily sell new, high-performance equipment to ensure reliability.
+
+Question: Ready to start?
+Answer: I’ve got all the info you need. Just tell me which drone or service you want to hear more about!
+
+Question: Do you offer repair services?
+Answer: Yes, our specialized centers in Davao and Nueva Ecija handle all repairs.
+
+Question: Do you sell spare parts?
+Answer: Yes, we maintain an inventory of genuine parts at our service centers.
+
+Question: How long is the warranty?
+Answer: Our drones come with a standard manufacturer's warranty. Ask an agent for specific model details.
+
+Question: Do you offer after-sales support?
+Answer: This is what we pride ourselves on! Our support doesn't end when the sale does.
+
+Question: Do you deliver?
+Answer: We can arrange shipping and delivery to most parts of the Philippines.
+
+Question: How long does shipping take?
+Answer: Usually a few days to a week depending on your location in the Philippines.
+
+Question: What happens if there’s a software bug?
+Answer: Our service team can help you with firmware updates and troubleshooting.
+
+Question: Why is my drone not connecting?
+Answer: That sounds like a technical issue. Would you like to speak with a technician?
+
+Question: What if I lose the drone?
+Answer: Modern drones have "Return to Home" features to prevent loss.
+
+Question: Do you provide insurance for the drones?
+Answer: We can recommend specialized drone insurance providers in the Philippines.
+
+Question: How do I become an Agridom dealer?
+Answer: We’re always looking for partners! Start by sending your name, location, and whether you have an existing agri-store to info@agridomcorp.com.
+
+Question: What are the qualifications for a dealer?
+Answer: Ideally, you should have a background in agriculture, a registered business, and a passion for helping farmers modernize.
+
+Question: Is there an application fee?
+Answer: There is no fee to apply. We want to hear your business proposal first!
+
+Question: Can I be a dealer if I’m just a pilot?
+Answer: We recommend partnering with a local business owner or registering your own business first.
+
+Question: What is the "Agridom Academy"?
+Answer: It’s our specialized training center in Davao that ensures your pilots (and your customers) are certified.
+
+Question: Is the training free?
+Answer: Training is typically included when you purchase a drone package from us.
+
+Question: Do you help with CAAP/TESDA certifications for my clients?
+Answer: Yes, our Academy is a partner for these certifications, making it a "one-stop shop" for your customers.
+
+Question: Can I manage a "Drone-as-a-Service" business?
+Answer: Many of our partners do both! They sell the hardware and offer spraying services on the side.
+
+Question: Can I be a dealer if I live abroad but own a farm in the PH?
+Answer: Yes, as long as you have a registered Philippine business entity.
+
+Question: Ready to grow with us?
+Answer: The future of farming is in the air. Let’s get you started as a partner today!
+
+Question: Can I apply for a job?
+Answer: We are always looking for talent. Send your CV to info@agridomcorp.com.
+
+Question: Are you hiring pilots?
+Answer: Feel free to send your resume! We’re always growing.
+
+Question: Hi
+Answer: Hello! 👋 How can I help you today?
+
+Question: Hello
+Answer: Hi there! Thanks for reaching out. How may I assist you?
+
+Question: Hey
+Answer: Hey! 😊 What can I do for you today?
+
+Question: Good morning
+Answer: Good morning! ☀️ Hope you’re having a great day. How can I help?
+
+Question: Good afternoon
+Answer: Good afternoon! How may I assist you today?
+
+Question: Good evening
+Answer: Good evening! 🌙 What can I help you with tonight?
+
+Question: Hi there
+Answer: Hi there! 👋 I’m here to help. What are you looking for today?
+
+Question: Hello there
+Answer: Hello! 😊 How can I assist you today?
+
+Question: Yo
+Answer: Hey! What’s up? How can I help?
+
+Question: What’s up
+Answer: Hey there! 👋 Let me know how I can help you.
+
+Question: Are you there?
+Answer: Yes, I’m here and ready to help 😊 What do you need?
+
+Question: Anyone there?
+Answer: I’m here! 👋 How can I assist you today?
+
+Question: Can you help me?
+Answer: Absolutely! 😊 What do you need help with?
+
+Question: I need help
+Answer: I’ve got you 👍 Tell me what you need.
+
+Question: Hi again
+Answer: Welcome back! 👋 How can I help you today?
+
+Question: Just checking
+Answer: No problem 😊 Let me know how I can assist you.
+
+Question: Test
+Answer: Test received ✔️ How can I help you today?
+
+Question: Is this a bot?
+Answer: I’m an AI assistant, but I’m here to help just like a real person would 😊 What can I do for you?
+
+Question: Are you real?
+Answer: I’m an AI assistant designed to help you quickly and accurately. How can I assist?
+
+Question: Hello, I have a question
+Answer: Sure! 😊 Go ahead—I’m listening.
